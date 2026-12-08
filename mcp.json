@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "status": "experimental",
+  "repository": "https://github.com/open-orbit/orbit-mcp",
+  "specificationSource": "https://github.com/open-orbit/orbit/tree/dce4ec5c5df409b11f987a24daaa9f5f34fa69cb",
+  "supportedSpecificationVersions": [
+    "0.2.0-draft.1"
+  ],
+  "resources": [
+    "src/orbit_mcp/server.py",
+    "tests/independent-client.mjs",
+    "fixtures"
+  ],
+  "entryPoints": {
+    "readme": "README.md",
+    "agents": "AGENTS.md",
+    "readingList": "llms.txt"
+  },
+  "validationCommand": "python -m unittest discover -s tests -v",
+  "transport": "stdio",
+  "protocolVersionTested": "2025-11-25",
+  "defaultPermissions": [
+    "read"
+  ],
+  "optInPermissions": [
+    "propose"
+  ],
+  "operatorOnly": [
+    "snapshotPath"
+  ],
+  "mutationTools": [],
+  "startup": "orbit-mcp /absolute/path/to/snapshot.json"
+}

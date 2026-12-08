@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "open-orbit-mcp"
+version = "0.2.0.dev1"
+description = "Read and proposal-only MCP server for one local ORBIT snapshot"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0 AND CC-BY-4.0"
+license-files = ["LICENSES/*.txt"]
+dependencies = ["open-orbit-planner==0.2.0.dev1", "mcp==1.30.0"]
+
+[project.scripts]
+orbit-mcp = "orbit_mcp.server:main"
